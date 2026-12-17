@@ -1,0 +1,336 @@
+section,field,metric,value
+dataset,all,rows,6497
+dataset,all,raw_columns,12
+dataset,all,input_features,11
+dataset,all,missing_cells,0
+dataset,all,duplicates_beyond_first,1177
+dataset,all,invalid_range_cells,0
+wine_type,red,count,1599
+wine_type,white,count,4898
+quality,3,count,30
+quality,3,share,0.0046175157765122364
+quality,4,count,216
+quality,4,share,0.0332461135908881
+quality,5,count,2138
+quality,5,share,0.32907495767277206
+quality,6,count,2836
+quality,6,share,0.43650915807295676
+quality,7,count,1079
+quality,7,share,0.1660766507618901
+quality,8,count,193
+quality,8,share,0.02970601816222872
+quality,9,count,5
+quality,9,share,0.0007695859627520394
+class,0,count,5220
+class,0,share,0.8034477451131291
+class,1,count,1277
+class,1,share,0.19655225488687086
+threshold,5,positive_count,6251
+threshold,5,positive_share,0.9621363706325997
+threshold,6,positive_count,4113
+threshold,6,positive_share,0.6330614129598277
+threshold,7,positive_count,1277
+threshold,7,positive_share,0.19655225488687086
+threshold,8,positive_count,198
+threshold,8,positive_share,0.030475604124980762
+feature,fixed acidity,dtype,float64
+feature,fixed acidity,count,6497
+feature,fixed acidity,missing,0
+feature,fixed acidity,min,3.8
+feature,fixed acidity,max,15.9
+feature,fixed acidity,mean,7.215307064799139
+feature,fixed acidity,std,1.2964337577998153
+feature,fixed acidity,median,7.0
+feature,fixed acidity,q1,6.4
+feature,fixed acidity,q3,7.7
+feature,fixed acidity,iqr_outliers,357
+feature,volatile acidity,dtype,float64
+feature,volatile acidity,count,6497
+feature,volatile acidity,missing,0
+feature,volatile acidity,min,0.08
+feature,volatile acidity,max,1.58
+feature,volatile acidity,mean,0.3396659996921656
+feature,volatile acidity,std,0.16463647408467877
+feature,volatile acidity,median,0.29
+feature,volatile acidity,q1,0.23
+feature,volatile acidity,q3,0.4
+feature,volatile acidity,iqr_outliers,377
+feature,citric acid,dtype,float64
+feature,citric acid,count,6497
+feature,citric acid,missing,0
+feature,citric acid,min,0.0
+feature,citric acid,max,1.66
+feature,citric acid,mean,0.3186332153301524
+feature,citric acid,std,0.14531786489759155
+feature,citric acid,median,0.31
+feature,citric acid,q1,0.25
+feature,citric acid,q3,0.39
+feature,citric acid,iqr_outliers,509
+feature,residual sugar,dtype,float64
+feature,residual sugar,count,6497
+feature,residual sugar,missing,0
+feature,residual sugar,min,0.6
+feature,residual sugar,max,65.8
+feature,residual sugar,mean,5.443235339387409
+feature,residual sugar,std,4.757803743147418
+feature,residual sugar,median,3.0
+feature,residual sugar,q1,1.8
+feature,residual sugar,q3,8.1
+feature,residual sugar,iqr_outliers,118
+feature,chlorides,dtype,float64
+feature,chlorides,count,6497
+feature,chlorides,missing,0
+feature,chlorides,min,0.009
+feature,chlorides,max,0.611
+feature,chlorides,mean,0.05603386178236109
+feature,chlorides,std,0.03503360137245907
+feature,chlorides,median,0.047
+feature,chlorides,q1,0.038
+feature,chlorides,q3,0.065
+feature,chlorides,iqr_outliers,286
+feature,free sulfur dioxide,dtype,float64
+feature,free sulfur dioxide,count,6497
+feature,free sulfur dioxide,missing,0
+feature,free sulfur dioxide,min,1.0
+feature,free sulfur dioxide,max,289.0
+feature,free sulfur dioxide,mean,30.525319378174544
+feature,free sulfur dioxide,std,17.7493997720025
+feature,free sulfur dioxide,median,29.0
+feature,free sulfur dioxide,q1,17.0
+feature,free sulfur dioxide,q3,41.0
+feature,free sulfur dioxide,iqr_outliers,62
+feature,total sulfur dioxide,dtype,float64
+feature,total sulfur dioxide,count,6497
+feature,total sulfur dioxide,missing,0
+feature,total sulfur dioxide,min,6.0
+feature,total sulfur dioxide,max,440.0
+feature,total sulfur dioxide,mean,115.7445744189626
+feature,total sulfur dioxide,std,56.521854522630285
+feature,total sulfur dioxide,median,118.0
+feature,total sulfur dioxide,q1,77.0
+feature,total sulfur dioxide,q3,156.0
+feature,total sulfur dioxide,iqr_outliers,10
+feature,density,dtype,float64
+feature,density,count,6497
+feature,density,missing,0
+feature,density,min,0.98711
+feature,density,max,1.03898
+feature,density,mean,0.9946966338309989
+feature,density,std,0.0029986730037190393
+feature,density,median,0.99489
+feature,density,q1,0.99234
+feature,density,q3,0.99699
+feature,density,iqr_outliers,3
+feature,pH,dtype,float64
+feature,pH,count,6497
+feature,pH,missing,0
+feature,pH,min,2.72
+feature,pH,max,4.01
+feature,pH,mean,3.2185008465445586
+feature,pH,std,0.16078720210398764
+feature,pH,median,3.21
+feature,pH,q1,3.11
+feature,pH,q3,3.32
+feature,pH,iqr_outliers,73
+feature,sulphates,dtype,float64
+feature,sulphates,count,6497
+feature,sulphates,missing,0
+feature,sulphates,min,0.22
+feature,sulphates,max,2.0
+feature,sulphates,mean,0.5312682776666154
+feature,sulphates,std,0.14880587361449027
+feature,sulphates,median,0.51
+feature,sulphates,q1,0.43
+feature,sulphates,q3,0.6
+feature,sulphates,iqr_outliers,191
+feature,alcohol,dtype,float64
+feature,alcohol,count,6497
+feature,alcohol,missing,0
+feature,alcohol,min,8.0
+feature,alcohol,max,14.9
+feature,alcohol,mean,10.491800831152839
+feature,alcohol,std,1.192711748870993
+feature,alcohol,median,10.3
+feature,alcohol,q1,9.5
+feature,alcohol,q3,11.3
+feature,alcohol,iqr_outliers,3
+feature,quality,dtype,int64
+feature,quality,count,6497
+feature,quality,missing,0
+feature,quality,min,3
+feature,quality,max,9
+feature,quality,mean,5.818377712790519
+feature,quality,std,0.8732552715311248
+feature,quality,median,6.0
+feature,quality,q1,5.0
+feature,quality,q3,6.0
+feature,quality,iqr_outliers,228
+correlation,fixed acidity / fixed acidity,pearson_r,1.0
+correlation,fixed acidity / volatile acidity,pearson_r,0.21900825635099574
+correlation,fixed acidity / citric acid,pearson_r,0.32443572544729976
+correlation,fixed acidity / residual sugar,pearson_r,-0.11198128107823482
+correlation,fixed acidity / chlorides,pearson_r,0.2981947717027338
+correlation,fixed acidity / free sulfur dioxide,pearson_r,-0.2827354283695625
+correlation,fixed acidity / total sulfur dioxide,pearson_r,-0.32905390129521767
+correlation,fixed acidity / density,pearson_r,0.45890998228056823
+correlation,fixed acidity / pH,pearson_r,-0.2527004683162197
+correlation,fixed acidity / sulphates,pearson_r,0.29956774438249295
+correlation,fixed acidity / alcohol,pearson_r,-0.09545152256118528
+correlation,fixed acidity / quality,pearson_r,-0.07674320790961939
+correlation,fixed acidity / target,pearson_r,-0.049447329218391074
+correlation,volatile acidity / fixed acidity,pearson_r,0.21900825635099574
+correlation,volatile acidity / volatile acidity,pearson_r,1.0
+correlation,volatile acidity / citric acid,pearson_r,-0.3779813170552629
+correlation,volatile acidity / residual sugar,pearson_r,-0.19601117434765578
+correlation,volatile acidity / chlorides,pearson_r,0.3771242764338664
+correlation,volatile acidity / free sulfur dioxide,pearson_r,-0.35255730641340643
+correlation,volatile acidity / total sulfur dioxide,pearson_r,-0.41447619465071844
+correlation,volatile acidity / density,pearson_r,0.2712956478513891
+correlation,volatile acidity / pH,pearson_r,0.2614544027422696
+correlation,volatile acidity / sulphates,pearson_r,0.22598367974107575
+correlation,volatile acidity / alcohol,pearson_r,-0.037640385838735795
+correlation,volatile acidity / quality,pearson_r,-0.2656994776114667
+correlation,volatile acidity / target,pearson_r,-0.15171382104758066
+correlation,citric acid / fixed acidity,pearson_r,0.32443572544729976
+correlation,citric acid / volatile acidity,pearson_r,-0.3779813170552629
+correlation,citric acid / citric acid,pearson_r,1.0
+correlation,citric acid / residual sugar,pearson_r,0.14245122598675958
+correlation,citric acid / chlorides,pearson_r,0.038998014089849896
+correlation,citric acid / free sulfur dioxide,pearson_r,0.13312580951823236
+correlation,citric acid / total sulfur dioxide,pearson_r,0.19524197598145362
+correlation,citric acid / density,pearson_r,0.09615392906410072
+correlation,citric acid / pH,pearson_r,-0.3298081911317224
+correlation,citric acid / sulphates,pearson_r,0.056197300134969715
+correlation,citric acid / alcohol,pearson_r,-0.010493492171301771
+correlation,citric acid / quality,pearson_r,0.08553171718367873
+correlation,citric acid / target,pearson_r,0.05444449168261792
+correlation,residual sugar / fixed acidity,pearson_r,-0.11198128107823482
+correlation,residual sugar / volatile acidity,pearson_r,-0.19601117434765578
+correlation,residual sugar / citric acid,pearson_r,0.14245122598675958
+correlation,residual sugar / residual sugar,pearson_r,1.0
+correlation,residual sugar / chlorides,pearson_r,-0.12894049990326992
+correlation,residual sugar / free sulfur dioxide,pearson_r,0.4028706400566597
+correlation,residual sugar / total sulfur dioxide,pearson_r,0.495481587006647
+correlation,residual sugar / density,pearson_r,0.5525169502932384
+correlation,residual sugar / pH,pearson_r,-0.2673198368768183
+correlation,residual sugar / sulphates,pearson_r,-0.18592740529018592
+correlation,residual sugar / alcohol,pearson_r,-0.3594147708156933
+correlation,residual sugar / quality,pearson_r,-0.036980484585769566
+correlation,residual sugar / target,pearson_r,-0.06399191653701547
+correlation,chlorides / fixed acidity,pearson_r,0.2981947717027338
+correlation,chlorides / volatile acidity,pearson_r,0.3771242764338664
+correlation,chlorides / citric acid,pearson_r,0.038998014089849896
+correlation,chlorides / residual sugar,pearson_r,-0.12894049990326992
+correlation,chlorides / chlorides,pearson_r,1.0
+correlation,chlorides / free sulfur dioxide,pearson_r,-0.19504478520770244
+correlation,chlorides / total sulfur dioxide,pearson_r,-0.2796304474433376
+correlation,chlorides / density,pearson_r,0.3626146565579577
+correlation,chlorides / pH,pearson_r,0.04470797955051939
+correlation,chlorides / sulphates,pearson_r,0.39559330654732955
+correlation,chlorides / alcohol,pearson_r,-0.2569155799734378
+correlation,chlorides / quality,pearson_r,-0.20066550043510237
+correlation,chlorides / target,pearson_r,-0.16178147898084905
+correlation,free sulfur dioxide / fixed acidity,pearson_r,-0.2827354283695625
+correlation,free sulfur dioxide / volatile acidity,pearson_r,-0.35255730641340643
+correlation,free sulfur dioxide / citric acid,pearson_r,0.13312580951823236
+correlation,free sulfur dioxide / residual sugar,pearson_r,0.4028706400566597
+correlation,free sulfur dioxide / chlorides,pearson_r,-0.19504478520770244
+correlation,free sulfur dioxide / free sulfur dioxide,pearson_r,1.0
+correlation,free sulfur dioxide / total sulfur dioxide,pearson_r,0.720934081378524
+correlation,free sulfur dioxide / density,pearson_r,0.025716842144469714
+correlation,free sulfur dioxide / pH,pearson_r,-0.1458538964001754
+correlation,free sulfur dioxide / sulphates,pearson_r,-0.18845724880121753
+correlation,free sulfur dioxide / alcohol,pearson_r,-0.17983843489305512
+correlation,free sulfur dioxide / quality,pearson_r,0.055463058616633
+correlation,free sulfur dioxide / target,pearson_r,0.014767063757208926
+correlation,total sulfur dioxide / fixed acidity,pearson_r,-0.32905390129521767
+correlation,total sulfur dioxide / volatile acidity,pearson_r,-0.41447619465071844
+correlation,total sulfur dioxide / citric acid,pearson_r,0.19524197598145362
+correlation,total sulfur dioxide / residual sugar,pearson_r,0.495481587006647
+correlation,total sulfur dioxide / chlorides,pearson_r,-0.2796304474433376
+correlation,total sulfur dioxide / free sulfur dioxide,pearson_r,0.720934081378524
+correlation,total sulfur dioxide / total sulfur dioxide,pearson_r,1.0
+correlation,total sulfur dioxide / density,pearson_r,0.032394512346548186
+correlation,total sulfur dioxide / pH,pearson_r,-0.23841310290342288
+correlation,total sulfur dioxide / sulphates,pearson_r,-0.2757268199162087
+correlation,total sulfur dioxide / alcohol,pearson_r,-0.2657396391094259
+correlation,total sulfur dioxide / quality,pearson_r,-0.041385453855609024
+correlation,total sulfur dioxide / target,pearson_r,-0.0512256113556547
+correlation,density / fixed acidity,pearson_r,0.45890998228056823
+correlation,density / volatile acidity,pearson_r,0.2712956478513891
+correlation,density / citric acid,pearson_r,0.09615392906410072
+correlation,density / residual sugar,pearson_r,0.5525169502932384
+correlation,density / chlorides,pearson_r,0.3626146565579577
+correlation,density / free sulfur dioxide,pearson_r,0.025716842144469714
+correlation,density / total sulfur dioxide,pearson_r,0.032394512346548186
+correlation,density / density,pearson_r,1.0
+correlation,density / pH,pearson_r,0.011686080687331476
+correlation,density / sulphates,pearson_r,0.2594784953458904
+correlation,density / alcohol,pearson_r,-0.6867454216820781
+correlation,density / quality,pearson_r,-0.3058579060694202
+correlation,density / target,pearson_r,-0.2754408297454039
+correlation,pH / fixed acidity,pearson_r,-0.2527004683162197
+correlation,pH / volatile acidity,pearson_r,0.2614544027422696
+correlation,pH / citric acid,pearson_r,-0.3298081911317224
+correlation,pH / residual sugar,pearson_r,-0.2673198368768183
+correlation,pH / chlorides,pearson_r,0.04470797955051939
+correlation,pH / free sulfur dioxide,pearson_r,-0.1458538964001754
+correlation,pH / total sulfur dioxide,pearson_r,-0.23841310290342288
+correlation,pH / density,pearson_r,0.011686080687331476
+correlation,pH / pH,pearson_r,1.0
+correlation,pH / sulphates,pearson_r,0.19212340657116442
+correlation,pH / alcohol,pearson_r,0.1212484670921917
+correlation,pH / quality,pearson_r,0.01950570371443272
+correlation,pH / target,pearson_r,0.02814870165227636
+correlation,sulphates / fixed acidity,pearson_r,0.29956774438249295
+correlation,sulphates / volatile acidity,pearson_r,0.22598367974107575
+correlation,sulphates / citric acid,pearson_r,0.056197300134969715
+correlation,sulphates / residual sugar,pearson_r,-0.18592740529018592
+correlation,sulphates / chlorides,pearson_r,0.39559330654732955
+correlation,sulphates / free sulfur dioxide,pearson_r,-0.18845724880121753
+correlation,sulphates / total sulfur dioxide,pearson_r,-0.2757268199162087
+correlation,sulphates / density,pearson_r,0.2594784953458904
+correlation,sulphates / pH,pearson_r,0.19212340657116442
+correlation,sulphates / sulphates,pearson_r,1.0
+correlation,sulphates / alcohol,pearson_r,-0.0030291949427626395
+correlation,sulphates / quality,pearson_r,0.03848544587651378
+correlation,sulphates / target,pearson_r,0.03397087927242009
+correlation,alcohol / fixed acidity,pearson_r,-0.09545152256118528
+correlation,alcohol / volatile acidity,pearson_r,-0.037640385838735795
+correlation,alcohol / citric acid,pearson_r,-0.010493492171301771
+correlation,alcohol / residual sugar,pearson_r,-0.3594147708156933
+correlation,alcohol / chlorides,pearson_r,-0.2569155799734378
+correlation,alcohol / free sulfur dioxide,pearson_r,-0.17983843489305512
+correlation,alcohol / total sulfur dioxide,pearson_r,-0.2657396391094259
+correlation,alcohol / density,pearson_r,-0.6867454216820781
+correlation,alcohol / pH,pearson_r,0.1212484670921917
+correlation,alcohol / sulphates,pearson_r,-0.0030291949427626395
+correlation,alcohol / alcohol,pearson_r,1.0
+correlation,alcohol / quality,pearson_r,0.4443185200076552
+correlation,alcohol / target,pearson_r,0.3904860126247375
+correlation,quality / fixed acidity,pearson_r,-0.07674320790961939
+correlation,quality / volatile acidity,pearson_r,-0.2656994776114667
+correlation,quality / citric acid,pearson_r,0.08553171718367873
+correlation,quality / residual sugar,pearson_r,-0.036980484585769566
+correlation,quality / chlorides,pearson_r,-0.20066550043510237
+correlation,quality / free sulfur dioxide,pearson_r,0.055463058616633
+correlation,quality / total sulfur dioxide,pearson_r,-0.041385453855609024
+correlation,quality / density,pearson_r,-0.3058579060694202
+correlation,quality / pH,pearson_r,0.01950570371443272
+correlation,quality / sulphates,pearson_r,0.03848544587651378
+correlation,quality / alcohol,pearson_r,0.4443185200076552
+correlation,quality / quality,pearson_r,1.0
+correlation,quality / target,pearson_r,0.759360378587429
+correlation,target / fixed acidity,pearson_r,-0.049447329218391074
+correlation,target / volatile acidity,pearson_r,-0.15171382104758066
+correlation,target / citric acid,pearson_r,0.05444449168261792
+correlation,target / residual sugar,pearson_r,-0.06399191653701547
+correlation,target / chlorides,pearson_r,-0.16178147898084905
+correlation,target / free sulfur dioxide,pearson_r,0.014767063757208926
+correlation,target / total sulfur dioxide,pearson_r,-0.0512256113556547
+correlation,target / density,pearson_r,-0.2754408297454039
+correlation,target / pH,pearson_r,0.02814870165227636
+correlation,target / sulphates,pearson_r,0.03397087927242009
+correlation,target / alcohol,pearson_r,0.3904860126247375
+correlation,target / quality,pearson_r,0.759360378587429
+correlation,target / target,pearson_r,1.0

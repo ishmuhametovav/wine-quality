@@ -1,0 +1,32 @@
+CASE bad_style.py; hook=python-style; exit=1; verdict=BLOCKED
+Python style and syntax..................................................Failed
+- hook id: python-style
+- exit code: 1
+
+bad_style.py: line 1: trailing whitespace or tab indentation
+
+Secret scan..............................................................Passed
+File size limit (1 MiB)..................................................Passed
+Configuration smoke check............................(no files to check)Skipped
+
+CASE fake_secret.txt; hook=secret-scan; exit=1; verdict=BLOCKED
+Python style and syntax..............................(no files to check)Skipped
+Secret scan..............................................................Failed
+- hook id: secret-scan
+- exit code: 1
+
+fake_secret.txt: potential credential detected (value hidden)
+
+File size limit (1 MiB)..................................................Passed
+Configuration smoke check............................(no files to check)Skipped
+
+CASE oversized.bin; hook=file-size; exit=1; verdict=BLOCKED
+Python style and syntax..............................(no files to check)Skipped
+Secret scan..............................................................Passed
+File size limit (1 MiB)..................................................Failed
+- hook id: file-size
+- exit code: 1
+
+oversized.bin: size 1048577 exceeds 1048576
+
+Configuration smoke check............................(no files to check)Skipped

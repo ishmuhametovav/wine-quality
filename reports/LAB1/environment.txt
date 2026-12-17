@@ -1,0 +1,9 @@
+Python 3.14.8
+Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-musl1
+pandas==3.0.3
+numpy==2.4.6
+matplotlib==3.10.6
+seaborn==0.13.2
+pydantic==2.12.5
+mlflow-skinny==2.22.0
+pre-commit==4.2.0
