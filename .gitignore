@@ -12,4 +12,6 @@ mlartifacts/
 *.key
 *.zip
 *:Zone.Identifier
-02-protect-and-run.sh/03-publish.sh
+/02-protect-and-run.sh
+/03-publish.sh
+/04-format-lab1.sh
