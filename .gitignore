@@ -11,3 +11,4 @@ mlartifacts/
 *.pem
 *.key
 *.zip
+02-protect-and-run.sh
