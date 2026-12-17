@@ -1,0 +1,24 @@
+repos:
+  - repo: local
+    hooks:
+      - id: python-style
+        name: Python style and syntax
+        entry: python3 scripts/hooks.py style
+        language: system
+        types: [python]
+      - id: secret-scan
+        name: Secret scan
+        entry: python3 scripts/hooks.py secrets
+        language: system
+        types: [file]
+      - id: file-size
+        name: File size limit (1 MiB)
+        entry: python3 scripts/hooks.py size
+        language: system
+        types: [file]
+      - id: quick-checks
+        name: Configuration smoke check
+        entry: python3 -m src.lab1 config
+        language: system
+        pass_filenames: false
+        files: '^(src/|configs/|scripts/)'
