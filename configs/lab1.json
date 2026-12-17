@@ -1,0 +1,9 @@
+{
+  "variant": 26,
+  "quality_threshold": 7,
+  "seed": 42,
+  "raw_dir": "data/raw",
+  "report_dir": "reports/LAB1",
+  "tracking_dir": "mlruns",
+  "expected_rows": {"red": 1599, "white": 4898}
+}

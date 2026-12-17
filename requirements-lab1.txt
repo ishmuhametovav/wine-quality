@@ -1,0 +1,2 @@
+mlflow-skinny==2.22.0
+pre-commit==4.2.0
