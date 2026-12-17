@@ -175,5 +175,3 @@
 | [precommit_config.yaml](precommit_config.yaml), [precommit_block.log](precommit_block.log) | Настройки и отрицательные тесты |
 | [environment.txt](environment.txt), [reproduce.log](reproduce.log) | Окружение и повторяемость анализа |
 | [branch_protection.json](branch_protection.json) | Правила защиты ветки `main` |
-
-*Отчёт оформлен по уже полученным результатам ЛР 1. При редакционной переработке данные, код эксперимента и результаты прогонов не изменялись.*
