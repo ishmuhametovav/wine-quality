@@ -1,0 +1,3 @@
+batch_size: BLOCKED; Input should be greater than or equal to 16
+hidden_layers: BLOCKED; Value error, hidden_layers must contain widths in [1, 512]
+patience: BLOCKED; Input should be less than or equal to 30

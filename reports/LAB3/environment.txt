@@ -1,0 +1,9 @@
+Python 3.13.18
+Linux-6.6.159+-x86_64-with-glibc2.39
+torch==2.14.1+cu130
+CUDA build=13.0
+accelerator=Tesla T4
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.4.6
+mlflow==2.22.0

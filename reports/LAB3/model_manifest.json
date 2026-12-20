@@ -1,0 +1,46 @@
+{
+  "full": {
+    "file": "dl_model.pt",
+    "sha256": "3016cde70b440dbc06065e0a3e43e476647c575c96d67ad9670b809b0779ff6a",
+    "parameters": 2881,
+    "state_sha256": "60baaa5b91f151cde2d5328d3245066e8ce4b43b40f708ac3f8ff345b246e7df",
+    "features": [
+      "fixed acidity",
+      "volatile acidity",
+      "citric acid",
+      "residual sugar",
+      "chlorides",
+      "free sulfur dioxide",
+      "total sulfur dioxide",
+      "density",
+      "pH",
+      "sulphates",
+      "alcohol"
+    ],
+    "threshold": 0.6,
+    "run_id": "7e60f73b26d84d88b7b7f7cd8fc6c1f7",
+    "reload_match": true
+  },
+  "chunk": {
+    "file": "dl_model_chunk.pt",
+    "sha256": "3016cde70b440dbc06065e0a3e43e476647c575c96d67ad9670b809b0779ff6a",
+    "parameters": 2881,
+    "state_sha256": "60baaa5b91f151cde2d5328d3245066e8ce4b43b40f708ac3f8ff345b246e7df",
+    "features": [
+      "fixed acidity",
+      "volatile acidity",
+      "citric acid",
+      "residual sugar",
+      "chlorides",
+      "free sulfur dioxide",
+      "total sulfur dioxide",
+      "density",
+      "pH",
+      "sulphates",
+      "alcohol"
+    ],
+    "threshold": 0.6,
+    "run_id": "0f16bc8eab044a999d3e5e8f4a073b30",
+    "reload_match": true
+  }
+}
