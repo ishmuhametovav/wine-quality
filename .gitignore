@@ -22,3 +22,7 @@ mlartifacts/
 /lab3_colab.ipynb
 /07-lab4.sh
 /lab4_results.tar.gz
+/08-lab5.sh
+/lab5_results.tar.gz
+.coverage
+.coverage.*

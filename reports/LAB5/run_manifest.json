@@ -1,0 +1,49 @@
+{
+  "code_commit": "a11696a003ef4b736d4cc2d6f843d003278105a9",
+  "config_sha256": "333c7102417c3b214e1c02a6bdd32e3762450c74244f15bcba5757ea82adf618",
+  "reference_sha256": "bd8fc5e122b60be059a16fca7aaa26b12bd301cf5b897d4ae450c8f1ce70e563",
+  "sources": [
+    {
+      "file": "winequality-red.csv",
+      "sha256": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+      "bytes": 84199
+    },
+    {
+      "file": "winequality-white.csv",
+      "sha256": "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836",
+      "bytes": 264426
+    }
+  ],
+  "experiment_id": "821056076978153764",
+  "runs": {
+    "similar": "7d7d654cdbfb4cebb5329a511a967569",
+    "similar_repeat": "d778f8b4ba9c4c618498c7c4038102ea",
+    "random": "46bb38e2db1f4322b8f3a239e590bd7f",
+    "random_repeat": "bc82af2ad47147bca11e7b56c8ffecc9",
+    "shift": "9f4fcdcebe4647f48e95ca87b5be91ec",
+    "class_share": "96e83198b90843cabd4c848c7b8b8c0f",
+    "label_flip": "458fde8f222c4bf897f94535eb8f50f6",
+    "changed_seed": "59ed264adb304961a6200701c5d326c2"
+  },
+  "sample_hashes": {
+    "similar.csv": "a45b00a1b6b6664402a5bd44ca1ae608bdcf7848bef3e54bfe36729eb627362f",
+    "similar_repeat.csv": "a45b00a1b6b6664402a5bd44ca1ae608bdcf7848bef3e54bfe36729eb627362f",
+    "random.csv": "901ee53ab5aae9ec4288bc18ad2b585cfba07ae28c84df6a031cb40c03da8638",
+    "random_repeat.csv": "901ee53ab5aae9ec4288bc18ad2b585cfba07ae28c84df6a031cb40c03da8638",
+    "shift.csv": "62ffd4f9851fad431e2dd83f771eef436d1d2e523c090286b4a5030ed3a07033",
+    "class_share.csv": "ba49db600d9c7da1da2b8b3bca9f8a6f7a0bf454ec115020623482bd70810a78",
+    "label_flip.csv": "49331ec1b8fb7ecff28a4cd6c00c979cca33375cb431f3e1932cce4635825de2",
+    "changed_seed.csv": "90d850755b601f499a0045097d9d72053679cf1fd7dbd6ea5a5cce8bfc820906"
+  },
+  "files": {
+    "generator_config.json": "333c7102417c3b214e1c02a6bdd32e3762450c74244f15bcba5757ea82adf618",
+    "generator_tests.log": "ebb0218859dc94e61698ddf34b2e03b51ee9d6ca3723fa13e4c0825c449504f9",
+    "environment.txt": "3cecc7617b292af93e6b6693b262f6e1d520baf91458456513dae46ce5a5118b",
+    "lab5_report.md": "116588c79d6d8f2dcae4f3a372534a3c7c98b67372952097025d104a9e0c2dfa",
+    "coverage.json": "5592895e3200e7d59de86d80d6876747501201156a0dddfb6b979faa98da6435",
+    "seed_negative.log": "d585f211b523969f4c30248bc726942af77bae155e2a6527d70f4dcacf645af6",
+    "scenario_metrics.csv": "165b607863f1e64b9e67c7a8a5413bb3df924e1541e5ba4f12a62584f303b98a",
+    "synthetic_metrics.csv": "59ef41d07ca0571dedc2aa29ed944c7bdad1040fd6ca06d090d92f2e9fdc5ed8",
+    "scenario_configs.json": "c12a24e1a5452111b55655880f1a7ad4a74ed44eab67fc721ca654eb6d75fe43"
+  }
+}

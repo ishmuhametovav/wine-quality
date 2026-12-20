@@ -1,0 +1,26 @@
+$ LAB5_BREAK_SEED=1 /home/habibu/python/wine-quality/.venv/bin/python -m pytest -q tests/lab5/test_generator.py::test_seed_reproduces
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_____________________________ test_seed_reproduces _____________________________
+
+generator = <src.lab5.generator.Generator object at 0x763adab5da90>
+cfg = GeneratorConfig(variant=26, mode='similar', n_rows=2000, seed=42, jitter_std=0.015, mean_shift_std={}, positive_class_...sugar', 'chlorides', 'free sulfur dioxide', 'total sulfur dioxide', 'density', 'pH', 'sulphates', 'alcohol', 'target'])
+
+    def test_seed_reproduces(generator, cfg):
+        # Only the negative-control invocation changes the repeat seed.
+        second_seed = cfg.seed + int(os.environ.get("LAB5_BREAK_SEED") == "1")
+        first = csv_bytes(generator.generate(cfg))
+        second = csv_bytes(generator.generate(cfg.changed(seed=second_seed)))
+>       assert first == second, "Repeat with the same seed must produce identical CSV bytes"
+E       AssertionError: Repeat with the same seed must produce identical CSV bytes
+E       assert b'fixed acidi...030150012,0\n' == b'fixed acidi...866807446,1\n'
+E         
+E         At index 145 diff: b'7' != b'5'
+E         Use -v to get more diff
+
+tests/lab5/test_generator.py:50: AssertionError
+=========================== short test summary info ============================
+FAILED tests/lab5/test_generator.py::test_seed_reproduces - AssertionError: R...
+1 failed in 1.18s
+
+exit=1; verdict=BLOCKED

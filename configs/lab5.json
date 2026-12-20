@@ -1,0 +1,12 @@
+{
+  "variant": 26,
+  "mode": "similar",
+  "n_rows": 5000,
+  "seed": 42,
+  "jitter_std": 0.015,
+  "mean_shift_std": {},
+  "positive_class_share": null,
+  "label_flip_fraction": 0.0,
+  "seasonality_amplitude": 0.0,
+  "output_columns": ["fixed acidity", "volatile acidity", "citric acid", "residual sugar", "chlorides", "free sulfur dioxide", "total sulfur dioxide", "density", "pH", "sulphates", "alcohol", "target"]
+}
