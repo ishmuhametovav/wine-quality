@@ -1,0 +1,12 @@
+parameter,max_abs_diff,tolerance
+counts,0.0,1e-08
+center,3.019806626980426e-14,1e-08
+scale,7.105427357601002e-15,1e-08
+means,1.6570078642530461e-12,1e-08
+covariance,4.4519943287468777e-13,1e-08
+inverse,9.141132295553689e-12,1e-08
+minimum,0.0,1e-08
+maximum,0.0,1e-08
+distance_threshold,1.1324274851176597e-12,1e-08
+confidence_threshold,0.0,1e-08
+decision_threshold,0.0,1e-08
