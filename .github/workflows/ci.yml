@@ -16,3 +16,5 @@ jobs:
       - run: python -m src.lab1 verify
       - run: python scripts/negative_controls.py
       - run: python -m src.lab1 run
+      - run: python -m pip install -r requirements-lab2.txt
+      - run: python -m src.lab2.run --check

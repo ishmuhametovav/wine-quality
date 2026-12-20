@@ -1,0 +1,21 @@
+{
+  "variant": 26,
+  "quality_threshold": 7,
+  "seed": 42,
+  "raw_dir": "data/raw",
+  "split_dir": "data/processed/lab2",
+  "report_dir": "reports/LAB2",
+  "tracking_dir": "mlruns",
+  "chunk_size": 512,
+  "split_ratios": [0.70, 0.15, 0.15],
+  "epochs": 12,
+  "alpha_grid": [0.0001, 0.001, 0.01],
+  "probability_thresholds": [0.3, 0.4, 0.5, 0.6, 0.7],
+  "learning_rate": 0.01,
+  "bootstrap_repeats": 300,
+  "metric_tolerance": 0.005,
+  "memory_tolerance_mib": 16,
+  "memory_multipliers": [1, 4, 16],
+  "preprocessing": ["standard_scaler", "mean_imputation_in_scaled_space"],
+  "model": "balanced_sgd_logistic"
+}

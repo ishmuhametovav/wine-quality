@@ -1,0 +1,7 @@
+Python 3.14.8
+Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-musl1
+scikit-learn==1.5.2
+pandas==3.0.3
+numpy==2.4.6
+joblib==1.5.3
+mlflow-skinny==2.22.0
