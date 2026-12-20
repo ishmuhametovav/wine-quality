@@ -1,0 +1,13 @@
+$ /home/habibu/python/wine-quality/.venv/bin/python -m pytest -q tests/lab5 --cov=src.lab5.generator --cov-report=term-missing --cov-report=json:/tmp/lab5_41q1ofry/report/coverage.json --cov-fail-under=80
+.............................                                            [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.8-final-0 ________________
+
+Name                    Stmts   Miss  Cover   Missing
+-----------------------------------------------------
+src/lab5/generator.py      76      3    96%   20, 23, 103
+-----------------------------------------------------
+TOTAL                      76      3    96%
+Coverage JSON written to file /tmp/lab5_41q1ofry/report/coverage.json
+Required test coverage of 80% reached. Total coverage: 96.05%
+29 passed in 1.90s
