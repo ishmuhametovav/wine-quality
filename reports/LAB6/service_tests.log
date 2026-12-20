@@ -1,0 +1,22 @@
+Actual localhost HTTP test
+Contracts: 9 PASS
+valid_ml: expected 200, actual 200; 
+in_range_ood: expected 200, actual 200; 
+missing: expected 422, actual 422; Field required
+wrong_type: expected 422, actual 422; Input should be a valid number
+out_of_range: expected 422, actual 422; Input should be less than or equal to 14.2
+extra_target: expected 422, actual 422; Extra inputs are not permitted
+missing_id: expected 422, actual 422; Field required
+unknown_version: expected 422, actual 422; Input should be 'ml-v1' or 'dl-v1'
+valid_dl: expected 200, actual 200; model probability parity
+/health: 100/100 successful, errors 0
+/predict: 100/100 successful, errors 0
+/metrics: 100/100 successful, errors 0
+/models: 100/100 successful, errors 0
+/promote: 100/100 successful, errors 0
+/rollback: 100/100 successful, errors 0
+promote: 640/640 successful; lost 0, overlap 19
+rollback: 640/640 successful; lost 0, overlap 31
+Tampered checkpoint load: BLOCKED; SHA-256 mismatch: bad_model.joblib
+Monitor: 60 samples, both versions; PASS
+VERDICT: PASS

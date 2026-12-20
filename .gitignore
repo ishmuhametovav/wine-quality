@@ -26,3 +26,5 @@ mlartifacts/
 /lab5_results.tar.gz
 .coverage
 .coverage.*
+/09-lab6.sh
+/lab6_results.tar.gz

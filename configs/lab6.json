@@ -1,0 +1,18 @@
+{
+  "variant": 26,
+  "seed": 42,
+  "host": "127.0.0.1",
+  "service_port": 8000,
+  "monitor_port": 8001,
+  "baseline": "ml-v1",
+  "candidate": "dl-v1",
+  "ml_sha256": "4530a544a364b3c08dbbe9b91a0c71cb08d7ded1d9a111c3f35fadec3e52e384",
+  "dl_sha256": "3016cde70b440dbc06065e0a3e43e476647c575c96d67ad9670b809b0779ff6a",
+  "validator_sha256": "816b791fb9d5ddebbe80a24c53ea5eec5d96559ab88a7916b96427e38621b0ae",
+  "sklearn_version": "1.5.2",
+  "requests_per_endpoint": 100,
+  "concurrency": 8,
+  "requests_per_worker": 80,
+  "min_success_rate": 0.999,
+  "monitor_interval_seconds": 0.1
+}
