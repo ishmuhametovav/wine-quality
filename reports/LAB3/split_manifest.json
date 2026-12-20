@@ -1,0 +1,42 @@
+{
+  "sources": [
+    {
+      "file": "winequality-red.csv",
+      "sha256": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+      "bytes": 84199
+    },
+    {
+      "file": "winequality-white.csv",
+      "sha256": "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836",
+      "bytes": 264426
+    }
+  ],
+  "seed": 42,
+  "split_ratios": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "feature_groups": 5318,
+  "cross_split_groups": 0,
+  "parts": {
+    "train": {
+      "rows": 4578,
+      "class_0": 3696,
+      "class_1": 882,
+      "sha256": "bd8fc5e122b60be059a16fca7aaa26b12bd301cf5b897d4ae450c8f1ce70e563"
+    },
+    "validation": {
+      "rows": 995,
+      "class_0": 784,
+      "class_1": 211,
+      "sha256": "bbae75fc640933690db68419584887feeb8c2e3bcecb0d0f2c3dae784362ea68"
+    },
+    "test": {
+      "rows": 924,
+      "class_0": 740,
+      "class_1": 184,
+      "sha256": "71c09d602517637bcd135ce6d0f830ef6f651b95849de56c86780dc84db66527"
+    }
+  }
+}
