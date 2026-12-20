@@ -1,0 +1,3 @@
+chunk_size: BLOCKED; Input should be greater than or equal to 16
+distance_quantile: BLOCKED; Input should be less than 1
+features: BLOCKED; Value error, features must be the 11 Wine Quality features in canonical order

@@ -1,0 +1,16 @@
+{
+  "reference_sha256": "3016cde70b440dbc06065e0a3e43e476647c575c96d67ad9670b809b0779ff6a",
+  "parameter_hashes": {
+    "validator_params.npz": "816b791fb9d5ddebbe80a24c53ea5eec5d96559ab88a7916b96427e38621b0ae",
+    "validator_params_chunk.npz": "c1ad29b11a7529fbb231760357573d7fb9fc341560829ca19cc03faf5a117f70"
+  },
+  "reload_match": {
+    "full": true,
+    "chunk": true
+  },
+  "reference_metrics": {
+    "f1": 0.5352697095435685,
+    "roc_auc": 0.8386016451233842,
+    "average_precision": 0.5503658982281411
+  }
+}

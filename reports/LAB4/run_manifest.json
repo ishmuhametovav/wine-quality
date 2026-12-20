@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-20",
+  "code_commit": "494ccb45607276e22dd5185eeb7e937ff8f43563",
+  "config_sha256": "627a51a70aa63275b3b9a9081e44ea5cbbbc1e6df43bfaf1f06583dc19c8d935",
+  "reference_sha256": "3016cde70b440dbc06065e0a3e43e476647c575c96d67ad9670b809b0779ff6a",
+  "reference_run_id": "7e60f73b26d84d88b7b7f7cd8fc6c1f7",
+  "reference_threshold": 0.6,
+  "parameter_hashes": {
+    "validator_params.npz": "816b791fb9d5ddebbe80a24c53ea5eec5d96559ab88a7916b96427e38621b0ae",
+    "validator_params_chunk.npz": "c1ad29b11a7529fbb231760357573d7fb9fc341560829ca19cc03faf5a117f70"
+  },
+  "experiment_id": "178668349716412155",
+  "runs": {
+    "full": "942bee1d2bd14854a9bd99e932852f5d",
+    "chunk": "9425a9f5e384402dbcd1bffb9841bcd5",
+    "full_repeat": "a084681e66d14a9db9bafc7ef1b6bea4",
+    "chunk_repeat": "d77550f0510c431f842f296ad0087dff",
+    "memory_full_1x": "e0ea5604acc142e380b5473e6b03661f",
+    "memory_chunk_1x": "4bb3516f4b0b470291271d44b5cd7a73",
+    "memory_full_4x": "976696b7990440e8bacaa96a1a162cb0",
+    "memory_chunk_4x": "c4d0f4b4e22149ee942cdc516c6718e2",
+    "memory_full_16x": "7a822345de20411082872ca562db5c33",
+    "memory_chunk_16x": "c4098cfcd9a449e9a76b4b2b54fa30d4",
+    "memory_full_64x": "bd827769b2e9452a954b48ebb2feecca",
+    "memory_chunk_64x": "cefa09a3643c491aa12522fd2478684d"
+  },
+  "checks": {
+    "negative_pass": true,
+    "memory_growth": 0.0,
+    "memory_verdict": "в пределах допуска"
+  },
+  "files": {
+    "reference_check.log": "d08fc83518929a55d57462b2712e7f0f0066b66e27f3fcc5db520ede771e9cac",
+    "statistics_compare.csv": "5f2ea2b509f5fa603bca4d2f38da37b9d627b31a12c134861af5e8a2083e58f0",
+    "memory_compare.csv": "0fe657d511aef259f8a17becf22e592fc4313b5156df683eb91cf6c2bac9b0c7",
+    "validator_params.npz": "816b791fb9d5ddebbe80a24c53ea5eec5d96559ab88a7916b96427e38621b0ae",
+    "lab4_report.md": "89569c4ce8c4af032507ea5575111c9f4b8b629210bad0c3914fc78d10c5e10b",
+    "reproduce.log": "3039d2be4a417c3aad6eca243c0e71952f94f0bc56c68711b41ed2a89dd29f38",
+    "model_manifest.json": "dbbdd8cfb2f8d83467915f54ee4be7afa6592f066636e34eab5cdebc3dd3852b",
+    "environment.txt": "6947d4d3b3775b2f183eec0eee437236aba595386aa705d2334610810cc13e40",
+    "validator_params_chunk.npz": "c1ad29b11a7529fbb231760357573d7fb9fc341560829ca19cc03faf5a117f70",
+    "config_negative_test.log": "9db3a9139177cc42fdaba728bcf35db8ff31c259e8c3a148d811aa8c60b7c4cb",
+    "memory_scaling.csv": "f6fcc19b82f596577d97ea9c08f8e13f8d864ded01302de02b8edf428b6dbb3c",
+    "validator_metrics.csv": "6aa04618114e371c6dff049405d930661cc2aa28f62a510869aa30b80ac177f8",
+    "validator_negative.log": "beb9abade6e1e417e84e234d9090c67b733fbb94b83c8122feea879a0eab76d0",
+    "split_manifest.json": "e3cf969a0419f50d8c8f92043960c6ce0726e6e24f861e0fdb18fc088f1bd5d1",
+    "figures/refusal_roc.png": "c96bd5b4ec18331ab78f91f8f10647cfa39fd9d2c1acc2ab9bd76ca593541f49",
+    "figures/memory_scaling.png": "e1e7b5a88350a51d9d01d3434d8c2322295bade96a89a09e6aaa5fa766bd6b80"
+  }
+}

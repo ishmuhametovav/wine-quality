@@ -1,0 +1,21 @@
+{
+  "variant": 26,
+  "seed": 42,
+  "features": ["fixed acidity", "volatile acidity", "citric acid", "residual sugar", "chlorides", "free sulfur dioxide", "total sulfur dioxide", "density", "pH", "sulphates", "alcohol"],
+  "distance": "classwise_mahalanobis",
+  "ridge": 0.001,
+  "distance_quantile": 0.96,
+  "confidence_quantile": 0.02,
+  "min_ood_recall": 0.9,
+  "max_false_refusal": 0.1,
+  "shift_sigma": 4.0,
+  "outlier_sigma": 8.0,
+  "chunk_size": 512,
+  "statistics_tolerance": 1e-8,
+  "metric_tolerance": 0.005,
+  "memory_tolerance_mib": 16.0,
+  "memory_multipliers": [1, 4, 16, 64],
+  "split_dir": "data/processed/lab2",
+  "report_dir": "reports/LAB4",
+  "tracking_dir": "mlruns"
+}

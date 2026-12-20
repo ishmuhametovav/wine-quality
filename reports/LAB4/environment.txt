@@ -1,0 +1,5 @@
+Python 3.14.8
+Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-musl1
+numpy==2.4.6
+pandas==3.0.3
+mlflow==2.22.0

@@ -1,0 +1,6 @@
+-r requirements-lab1.txt
+-r requirements-lab2.txt
+numpy>=1.26,<3
+pandas>=1.5,<4
+pydantic>=2,<3
+matplotlib>=3.7,<4
