@@ -16,3 +16,7 @@ mlartifacts/
 /03-publish.sh
 /04-format-lab1.sh
 /05-lab2.sh
+/06-lab3.sh
+/lab3_input.tar.gz
+/lab3_results.tar.gz
+/lab3_colab.ipynb
