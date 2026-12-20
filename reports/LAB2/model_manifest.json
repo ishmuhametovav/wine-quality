@@ -1,0 +1,44 @@
+{
+  "full": {
+    "file": "ml_model.joblib",
+    "sha256": "4530a544a364b3c08dbbe9b91a0c71cb08d7ded1d9a111c3f35fadec3e52e384",
+    "threshold": 0.4,
+    "alpha": 0.0001,
+    "features": [
+      "fixed acidity",
+      "volatile acidity",
+      "citric acid",
+      "residual sugar",
+      "chlorides",
+      "free sulfur dioxide",
+      "total sulfur dioxide",
+      "density",
+      "pH",
+      "sulphates",
+      "alcohol"
+    ],
+    "run_id": "d5f7b397648845309b549f44838e109f",
+    "reload_match": true
+  },
+  "chunk": {
+    "file": "ml_model_chunk.joblib",
+    "sha256": "f138f02a95573ec7e0201f94a5697ccb643ea976b512396564c67b9784489980",
+    "threshold": 0.4,
+    "alpha": 0.0001,
+    "features": [
+      "fixed acidity",
+      "volatile acidity",
+      "citric acid",
+      "residual sugar",
+      "chlorides",
+      "free sulfur dioxide",
+      "total sulfur dioxide",
+      "density",
+      "pH",
+      "sulphates",
+      "alcohol"
+    ],
+    "run_id": "d8afd15e31bb4a678c91a1e4991ffc25",
+    "reload_match": true
+  }
+}
