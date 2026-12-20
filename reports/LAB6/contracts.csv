@@ -1,0 +1,10 @@
+case,path,expected,actual,explanation,verdict
+valid_ml,/predict,200,200,,PASS
+in_range_ood,/predict,200,200,,PASS
+missing,/predict,422,422,Field required,PASS
+wrong_type,/predict,422,422,Input should be a valid number,PASS
+out_of_range,/predict,422,422,Input should be less than or equal to 14.2,PASS
+extra_target,/predict,422,422,Extra inputs are not permitted,PASS
+missing_id,/predict,422,422,Field required,PASS
+unknown_version,/promote,422,422,Input should be 'ml-v1' or 'dl-v1',PASS
+valid_dl,/predict,200,200,model probability parity,PASS
