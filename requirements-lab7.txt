@@ -1,0 +1,2 @@
+-r requirements-lab6.txt
+evidently==0.7.23; python_version < "3.14"

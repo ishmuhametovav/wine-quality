@@ -1,0 +1,21 @@
+{
+  "variant": 26,
+  "seed": 42,
+  "max_workers": 4,
+  "worker_chunk_size": 16,
+  "benchmark_rows": 512,
+  "warmup": 2,
+  "repeats": 5,
+  "reference_rows": 3000,
+  "stream_rows": 2500,
+  "drift_onset": 1000,
+  "window_size": 500,
+  "window_step": 250,
+  "psi_threshold": 0.2,
+  "ks_threshold": 0.15,
+  "csi_threshold": 0.2,
+  "detection_deadline_rows": 750,
+  "max_clean_alerts": 1,
+  "shift_std": {"alcohol": 1.5, "pH": -1.5},
+  "drift_positive_share": 0.8
+}
