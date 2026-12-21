@@ -1,0 +1,101 @@
+{
+  "active": "ml-v1",
+  "previous": "dl-v1",
+  "sequence": 2,
+  "versions": {
+    "ml-v1": {
+      "version": "ml-v1",
+      "path": "reports/LAB2/ml_model.joblib",
+      "sha256": "4530a544a364b3c08dbbe9b91a0c71cb08d7ded1d9a111c3f35fadec3e52e384",
+      "threshold": 0.4,
+      "confidence_threshold": 0.013685015982210601,
+      "metrics": {
+        "f1": 0.5526838966202783,
+        "roc_auc": 0.8205493537015277,
+        "average_precision": 0.5197083481998849
+      },
+      "source_run_id": "d5f7b397648845309b549f44838e109f",
+      "status": "active"
+    },
+    "dl-v1": {
+      "version": "dl-v1",
+      "path": "reports/LAB3/dl_model.pt",
+      "sha256": "3016cde70b440dbc06065e0a3e43e476647c575c96d67ad9670b809b0779ff6a",
+      "threshold": 0.6,
+      "confidence_threshold": 0.017542940378189143,
+      "metrics": {
+        "f1": 0.5352697095435685,
+        "roc_auc": 0.8386016451233842,
+        "average_precision": 0.5503738823235873
+      },
+      "source_run_id": "7e60f73b26d84d88b7b7f7cd8fc6c1f7",
+      "status": "retired"
+    }
+  },
+  "history": [
+    {
+      "sequence": 0,
+      "timestamp": "2026-12-21T05:37:36.433693+00:00",
+      "version": "ml-v1",
+      "from": null,
+      "to": "preparing",
+      "reason": "registered; hash and model checked during startup"
+    },
+    {
+      "sequence": 0,
+      "timestamp": "2026-12-21T05:37:36.433705+00:00",
+      "version": "dl-v1",
+      "from": null,
+      "to": "preparing",
+      "reason": "registered; hash and model checked during startup"
+    },
+    {
+      "sequence": 0,
+      "timestamp": "2026-12-21T05:37:36.433710+00:00",
+      "version": "ml-v1",
+      "from": "preparing",
+      "to": "active",
+      "reason": "initial working model"
+    },
+    {
+      "sequence": 0,
+      "timestamp": "2026-12-21T05:37:36.433714+00:00",
+      "version": "dl-v1",
+      "from": "preparing",
+      "to": "trial",
+      "reason": "candidate ready"
+    },
+    {
+      "sequence": 1,
+      "timestamp": "2026-12-21T05:37:41.414821+00:00",
+      "version": "ml-v1",
+      "from": "active",
+      "to": "retired",
+      "reason": "promote requested version"
+    },
+    {
+      "sequence": 1,
+      "timestamp": "2026-12-21T05:37:41.414833+00:00",
+      "version": "dl-v1",
+      "from": "trial",
+      "to": "active",
+      "reason": "promote requested version"
+    },
+    {
+      "sequence": 2,
+      "timestamp": "2026-12-21T05:37:44.582504+00:00",
+      "version": "dl-v1",
+      "from": "active",
+      "to": "retired",
+      "reason": "promote requested version"
+    },
+    {
+      "sequence": 2,
+      "timestamp": "2026-12-21T05:37:44.582517+00:00",
+      "version": "ml-v1",
+      "from": "retired",
+      "to": "active",
+      "reason": "promote requested version"
+    }
+  ]
+}

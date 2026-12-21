@@ -1,0 +1,4 @@
+scenario,windows,onset,first_alert_start,first_alert_end,delay_rows,deadline_rows,false_alerts,alert_windows,verdict,run_id
+clean,9,,,,,750,0,0,PASS,0a969fc89deb469984ba3f91a97a32eb
+mean_shift,9,1000,750,1250,250,750,0,6,PASS,72d35a7059b34792810466255f9d1b82
+class_share,9,1000,750,1250,250,750,0,6,PASS,17e43fbfb607470aaf96c3d1c9e1839e

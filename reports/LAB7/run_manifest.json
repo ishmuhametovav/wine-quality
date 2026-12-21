@@ -1,0 +1,81 @@
+{
+  "code_commit": "b3d4b50245e226c9f54430a083c4dff16a8f3d6c",
+  "config_sha256": "b6386d18efeb900c78223d01700881ecdae950273c3c37f6221c01e987c2de00",
+  "reference_sha256": "bd8fc5e122b60be059a16fca7aaa26b12bd301cf5b897d4ae450c8f1ce70e563",
+  "sources": [
+    {
+      "file": "winequality-red.csv",
+      "sha256": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+      "bytes": 84199
+    },
+    {
+      "file": "winequality-white.csv",
+      "sha256": "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836",
+      "bytes": 264426
+    }
+  ],
+  "models": {
+    "ml-v1": "4530a544a364b3c08dbbe9b91a0c71cb08d7ded1d9a111c3f35fadec3e52e384",
+    "dl-v1": "3016cde70b440dbc06065e0a3e43e476647c575c96d67ad9670b809b0779ff6a"
+  },
+  "validator_sha256": "816b791fb9d5ddebbe80a24c53ea5eec5d96559ab88a7916b96427e38621b0ae",
+  "experiment_id": "993200642535226346",
+  "runs": {
+    "bench_ml-v1_1_warmup_1": "e33698c7fa904d078c6e79a32557e85c",
+    "bench_ml-v1_1_warmup_2": "a98fa8f271cf44b6bc71cd4b35ce67ad",
+    "bench_ml-v1_1_measured_1": "20ad70d74ee84d31bb2138cbd4ebc841",
+    "bench_ml-v1_1_measured_2": "db26269b968a4f7193473a330c102248",
+    "bench_ml-v1_1_measured_3": "3beb75d7559043b98d46d82391749fb5",
+    "bench_ml-v1_1_measured_4": "e7fc7420751c45859909fa5ad847170c",
+    "bench_ml-v1_1_measured_5": "1725c328878a407e86bcc578a7094d35",
+    "bench_ml-v1_4_warmup_1": "f248be3f98464c3f86bbfea9dbf9bcbb",
+    "bench_ml-v1_4_warmup_2": "1320cbc7a20c4a4baed8c97f251918a4",
+    "bench_ml-v1_4_measured_1": "5189c7492fdd464bbbb971d39e67f9b0",
+    "bench_ml-v1_4_measured_2": "901001e7d1314e3d9f94218fe6ef14be",
+    "bench_ml-v1_4_measured_3": "92ced8774e664da9b031ea7cd82af889",
+    "bench_ml-v1_4_measured_4": "6d19b1bd42cc4c6a9c575a8826b74f3a",
+    "bench_ml-v1_4_measured_5": "b51d20193ebb44aca120d3748aaf0b7f",
+    "bench_dl-v1_1_warmup_1": "a03178571fdc41fda0fb6a93edf7c07a",
+    "bench_dl-v1_1_warmup_2": "8c48c61ac332400093e269727bca7781",
+    "bench_dl-v1_1_measured_1": "058edac4178f4bd99b4164f4007a6808",
+    "bench_dl-v1_1_measured_2": "94ffac3407804575aeb8f694624ecb5a",
+    "bench_dl-v1_1_measured_3": "570608b4d21c42b19fcf1b5aca1c23b2",
+    "bench_dl-v1_1_measured_4": "c8c88875e6b14ecbb9698ce57b1c79b0",
+    "bench_dl-v1_1_measured_5": "01518d52aa4f42efb8dc0c25289ed705",
+    "bench_dl-v1_4_warmup_1": "4829edb1b3dc4ae5b542ecdf35843cc5",
+    "bench_dl-v1_4_warmup_2": "caee7248a7d84d64bea84650a1f5a1c3",
+    "bench_dl-v1_4_measured_1": "5ae7b44e108e4f7dba7c4c248ac1e0a7",
+    "bench_dl-v1_4_measured_2": "8e2024fe9b564686adba4629af11a41f",
+    "bench_dl-v1_4_measured_3": "cd277a44f26e4bfda9c3c3ae3c8e5432",
+    "bench_dl-v1_4_measured_4": "aefc7e1e94cb4e11a9c36a4f1bcdb93c",
+    "bench_dl-v1_4_measured_5": "4ed38dc88ac14acc9d61b69f3cdc17fc",
+    "drift_clean": "0a969fc89deb469984ba3f91a97a32eb",
+    "drift_mean_shift": "72d35a7059b34792810466255f9d1b82",
+    "drift_class_share": "17e43fbfb607470aaf96c3d1c9e1839e",
+    "worker_fault": "b79ef5025d3e4eab8f5d0d9d9f8ebd1f",
+    "contracts": "a95330ffc3c045b5ac3498444e69f186"
+  },
+  "available_workers": 4,
+  "local_files": {
+    "data/service/lab7/drift_streams.csv.gz": "7e9597b5e27d5be583260b9e77933c26b178581dd988469938923b49f3df2061",
+    "data/service/lab7/evidently_report.html": "307aa119e5f75be0445f551e0e1f88f29e1f52c6753bb735f108c798666f8c80"
+  },
+  "files": {
+    "evidently_report.json": "b1c01dc3286245c96a972ed49c44dc66a030a86cf4da34281d49e059372c51c7",
+    "registry.json": "be1ecc8c934b8c24bf6d99bc4fd8974ffd992fe97d9fa487bc2998180fa68f3e",
+    "service_metrics.json": "1b6d0fbe1d9731d06500abf36b0bc8e3e5f3b29b3a67381c27cda8f1239adfb7",
+    "worker_fault.json": "7661f1f11e599f5e8fbb7cf4f2827cb80c4a30e7bda298484ce4d85d2235329a",
+    "stopped_worker.pid": "62f6d46c48c7d9ff3d09a408d0ec880f167a5dc9c8fd343a4e56e96318349583",
+    "drift_plot.png": "5e970068f24ae4a73baea95bc950dc86a331d4c65a4b3c96996815c8b3f5a6c6",
+    "parallel_summary.csv": "102d14ad83338188fe0273ad8698ed9428afa3eebf136f1a705c234fbbf63f4e",
+    "feature_drift.csv": "b5061d4cc51220b8f5b20f5bce5f69ccb0c318f4bd3116b8903b5b81b70b4323",
+    "environment.txt": "e5f5caa61b52aef51f132d03224c50a8f03cb1ef39df89c4078e78c9087ecf8b",
+    "parallel_benchmark.csv": "d0ceb799c9c76c0e30d718f0c4dce568bc8db9b0e5bc2447ce18bfd5a35964f3",
+    "evidently_environment.txt": "6076470e6d668add44b636ae1120bdb3bb15cdc1072a4652f16de648d1fa76a8",
+    "stream_manifest.json": "222362631f1d09a7bb7c7b80066fcab9121a65c8ed9589f73b9ba800a67b0ed0",
+    "drift_metrics.csv": "216876f5b87e6dd11db67d5a98a60c03255f01396275e26c31245f5dd25b17e9",
+    "drift_drills.csv": "60f64bc670028c9d7f3cbd11d10f3a8bbb73b1649b83428d41924e3ab65529e1",
+    "lab7_report.md": "87c01dd90f14cdb033cf233a663615aedc209743d44256bd35b61a8473d56029",
+    "batch_contracts.csv": "83c9ccd172d09a73930ed9a05a593dceed7323c31472d2941ce3facee390ca63"
+  }
+}

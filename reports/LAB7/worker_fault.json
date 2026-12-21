@@ -1,0 +1,20 @@
+{
+  "verdict": "PASS",
+  "workers": 4,
+  "stopped_worker_pid": 896,
+  "service_pid": 887,
+  "fallback": true,
+  "reason": "worker_terminated",
+  "sent": 64,
+  "successful": 64,
+  "lost": 0,
+  "health_status": 200,
+  "recovered_worker_pids": [
+    906,
+    907,
+    908,
+    909
+  ],
+  "max_probability_delta": 0.0,
+  "run_id": "b79ef5025d3e4eab8f5d0d9d9f8ebd1f"
+}
