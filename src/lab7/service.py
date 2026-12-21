@@ -6,7 +6,10 @@ from threading import Lock
 
 from fastapi import HTTPException
 from joblib import Parallel, cpu_count, delayed, parallel_config
-from joblib.externals.loky.process_executor import TerminatedWorkerError
+try:
+    from joblib.externals.loky.process_executor import TerminatedWorkerError
+except ImportError:
+    from loky.process_executor import TerminatedWorkerError
 import numpy as np
 
 from src.lab4.validator import evaluate
