@@ -1,0 +1,6 @@
+case,expected,actual,verdict,detail
+single_vs_batch,200,200,PASS,max_probability_delta=1.11022302e-16
+single_worker_vs_multi,200,200,PASS,max_probability_delta=0
+duplicate_ids,422,422,PASS,"[{'loc': ['body'], 'msg': 'Value error, Batch request IDs must be unique', 'type': 'value_error'}]"
+invalid_item,422,422,PASS,"[{'loc': ['body', 'requests', 0, 'features', 'alcohol'], 'msg': 'Field required', 'type': 'missing'}]"
+too_many_workers,422,422,PASS,workers must not exceed 4 available workers

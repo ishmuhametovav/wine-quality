@@ -1,0 +1,57 @@
+{
+  "active": "ml-v1",
+  "uptime_seconds": 30.22748131699973,
+  "http_total": 86,
+  "http_5xx": 0,
+  "http_4xx": 3,
+  "http_by_endpoint": [
+    {
+      "path": "/batch/info",
+      "status": 200,
+      "count": 1
+    },
+    {
+      "path": "/health",
+      "status": 200,
+      "count": 6
+    },
+    {
+      "path": "/internal/stop-worker",
+      "status": 200,
+      "count": 1
+    },
+    {
+      "path": "/predict",
+      "status": 200,
+      "count": 16
+    },
+    {
+      "path": "/predict/batch",
+      "status": 200,
+      "count": 55
+    },
+    {
+      "path": "/predict/batch",
+      "status": 422,
+      "count": 3
+    },
+    {
+      "path": "/promote",
+      "status": 200,
+      "count": 4
+    }
+  ],
+  "predictions": 26100,
+  "accepted": 23888,
+  "refused": 2212,
+  "by_version": {
+    "ml-v1": 18228,
+    "dl-v1": 7872
+  },
+  "latency_ms": {
+    "p50": 1.5031000000362837,
+    "p95": 1.9391250000353466,
+    "p99": 2.0119050003359007
+  },
+  "latency_window": 16
+}

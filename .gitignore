@@ -28,3 +28,8 @@ mlartifacts/
 .coverage.*
 /09-lab6.sh
 /lab6_results.tar.gz
+/10-lab7.sh
+/10-lab7-fixed.sh
+/10-lab7-alpine.sh
+/.venv-evidently/
+/lab7_results.tar.gz

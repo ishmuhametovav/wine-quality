@@ -1,0 +1,137 @@
+{
+  "metrics": [
+    {
+      "id": "245688e1cb575da97579530a6aab3e70",
+      "metric_name": "ValueDrift(column=fixed acidity,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "fixed acidity",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.052659106357603805
+    },
+    {
+      "id": "aa6701b7226451abb7b232c5f07b1cab",
+      "metric_name": "ValueDrift(column=volatile acidity,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "volatile acidity",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.0312725126931043
+    },
+    {
+      "id": "6d0ff265e33917be644ec883a3edb8ba",
+      "metric_name": "ValueDrift(column=citric acid,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "citric acid",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.02041050636758002
+    },
+    {
+      "id": "078dd2e178df0e6556ce8c350ac038d7",
+      "metric_name": "ValueDrift(column=residual sugar,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "residual sugar",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.048582085924760925
+    },
+    {
+      "id": "71f1b3e5b46f2455234b3e05c631fd32",
+      "metric_name": "ValueDrift(column=chlorides,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "chlorides",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.03360195246836503
+    },
+    {
+      "id": "fe2837467b5b5f97cada0912c35532de",
+      "metric_name": "ValueDrift(column=free sulfur dioxide,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "free sulfur dioxide",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.023786817357295348
+    },
+    {
+      "id": "0249227b42429e7c2a8e1fcfeaba7daf",
+      "metric_name": "ValueDrift(column=total sulfur dioxide,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "total sulfur dioxide",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.05185021822686157
+    },
+    {
+      "id": "7ab9accc457488544b20e18aaae74182",
+      "metric_name": "ValueDrift(column=density,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "density",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.09700837325360542
+    },
+    {
+      "id": "ccf205b571c2d9fd28a47372a274f869",
+      "metric_name": "ValueDrift(column=pH,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "pH",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.03318501790180009
+    },
+    {
+      "id": "98fa819ee32d1998f3de9cc5d64bcb2b",
+      "metric_name": "ValueDrift(column=sulphates,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "sulphates",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.03938390753644894
+    },
+    {
+      "id": "df6c545364a75ea3e8f86259318272f0",
+      "metric_name": "ValueDrift(column=alcohol,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "alcohol",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.13208598415023223
+    },
+    {
+      "id": "909193841572be57799828f8cc98d824",
+      "metric_name": "ValueDrift(column=probability,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "probability",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.09650193639485205
+    }
+  ],
+  "tests": []
+}

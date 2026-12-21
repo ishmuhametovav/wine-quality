@@ -1,0 +1,20 @@
+{
+  "reference_rows": 3000,
+  "rows": {
+    "reference": 3000,
+    "clean": 2500,
+    "mean_shift": 2500,
+    "class_share": 2500
+  },
+  "seed_reference": 42,
+  "seed_clean": 43,
+  "seed_mean_shift": 44,
+  "seed_class_share": 45,
+  "onset": 1000,
+  "model": "ml-v1",
+  "mean_shift_std": {
+    "alcohol": 1.5,
+    "pH": -1.5
+  },
+  "positive_class_share": 0.8
+}
